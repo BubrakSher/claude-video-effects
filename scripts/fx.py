@@ -6,6 +6,8 @@ Many effects:  python fx.py --plan plan.json in.mp4 out.mp4
 Quick check:   python fx.py --plan plan.json in.mp4 check.png --still 4.5
 List them:     python fx.py --list
 """
+import utils.transport
+import utils.session
 import argparse, json, math, os, random, subprocess, sys
 import numpy as np
 import cv2
